@@ -13,7 +13,7 @@ Outside client work I develop for exploration: skills and MCP servers that conne
 AI agents to real-world devices and services, agentic tooling, local LLM inference and a
 steady stream of 3D prints.
 
-- 🔭 Currently deep-diving into **agentic AI**, **harness and context engineering**, and **running LLMs locally**
+- 🔭 Currently deep-diving into **agentic AI**, **context engineering**, and **running LLMs locally**
 - 🧬 Interested in **reading books**, **longevity**, **cryonics** and **biology**
 - 🖨️ Side quests: 3D printing, chess (opening repertoire: 1. a3)
 - 📫 Reach me via [LinkedIn](https://www.linkedin.com/in/anderssen/)
